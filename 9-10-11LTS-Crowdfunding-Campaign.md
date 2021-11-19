@@ -40,7 +40,7 @@ Financed: 0€ (0%)
 
 ### :new_moon: Milestone 2: Compatibility with TYPO3 10LTS
 
-Total required financing: 6500€
+Total required financing: 6800€
 
 Financed: 0€ (0%)
 
@@ -53,6 +53,7 @@ Financed: 0€ (0%)
 - completely rewrite the FE editor in Extbase/Fluid with a Bootstrap-5-compatible HTML template (to get rid of the mkforms/rn_base dependency)
 - fix more PHPStan warnings
 - fix the Core usage to work with TYPO3 10LTS
+- drop the jQuery dependency for the FE JavaScript
 
 ### :new_moon: Milestone 3: Compatibility with TYPO3 11LTS
 
