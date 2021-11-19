@@ -81,7 +81,7 @@ Financed: 0€ (0%)
 
 Total required financing: 6000€
 
-- update the DB, models, FE output
+- update the DB, TCEforms, models, FE output
 - update the OpenImmo import to write to the new structure
 - add an upgrade wizard for existing data
 
@@ -89,7 +89,7 @@ Financed: 0€ (0%)
 
 ### :new_moon: Milestone 5: Rewrite the front end and emails with Extbase/fluid
 
-Total required financing: 6000€
+Total required financing: 7500€
 
 Financed: 0€ (0%)
 
@@ -97,6 +97,7 @@ Financed: 0€ (0%)
 - switch the list views to Extbase/Fluid
 - switch the single view parts to Extbase/Fluid
 - switch the contact form to Extbase/Fluid
+- get the extension to work with translations and workspaces
 
 ### :new_moon: Milestone 6: Rewrite the OpenImmo import with Extbase
 
