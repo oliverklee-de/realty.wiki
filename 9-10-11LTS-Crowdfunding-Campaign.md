@@ -57,7 +57,7 @@ Financed: 0€ (0%)
 
 ### :new_moon: Milestone 3: Compatibility with TYPO3 11LTS
 
-Total required financing: 6000€
+Total required financing: 5000€
 
 Financed: 0€ (0%)
 
@@ -69,6 +69,17 @@ Financed: 0€ (0%)
 - fix the Core usage to work with TYPO3 11LTS
 - fix more PHPStan warnings
 - switch the tests from the Nimut testing framework to the Core testing framework
+
+### :new_moon: Milestone 4: Rewrite the front end and emails with Extbase/fluid
+
+Total required financing: 6000€
+
+Financed: 0€ (0%)
+
+- switch the emails to Extbase/Fluid
+- switch the list views to Extbase/Fluid
+- switch the single view parts to Extbase/Fluid
+- switch the contact form to Extbase/Fluid
 
 ## :heart: Campaign backers
 
