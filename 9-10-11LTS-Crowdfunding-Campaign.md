@@ -41,7 +41,7 @@ Financed: 0€ (0%)
 
 ### :new_moon: Milestone 2: Compatibility with TYPO3 10LTS
 
-Total required financing: 7000€
+Total required financing: 7500€
 
 Financed: 0€ (0%)
 
@@ -57,6 +57,7 @@ Financed: 0€ (0%)
 - drop the jQuery dependency for the FE JavaScript
 - add Console commands for the Scheduler tasks
 - add type annotations for PHP 7.2
+- add Rector to the tool chain
 
 ### :new_moon: Milestone 3: Compatibility with TYPO3 11LTS
 
