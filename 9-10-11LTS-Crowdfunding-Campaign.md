@@ -38,6 +38,7 @@ Financed: 0€ (0%)
 - fix PHPStan warnings
 - add compatibility with PHP 7.3 and 7.4
 - add type annotations for PHP 7.0
+- clean up the TCEforms with tabs
 
 ### :new_moon: Milestone 2: Compatibility with TYPO3 10LTS
 
