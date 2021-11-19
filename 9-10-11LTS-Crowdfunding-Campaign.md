@@ -51,6 +51,7 @@ Financed: 0€ (0%)
 - upgrade PHPUnit
 - rename the TypoScript files to `.typoscript`
 - completely rewrite the FE editor in Extbase/Fluid with a Bootstrap-5-compatible HTML template (to get rid of the mkforms/rn_base dependency)
+- fix more PHPStan warnings
 - fix the Core usage to work with TYPO3 10LTS
 
 ### :new_moon: Milestone 3: Compatibility with TYPO3 11LTS
@@ -64,6 +65,8 @@ Financed: 0€ (0%)
 - upgrade PHPUnit
 - add a feature in oelib to conditionally render Fluid template parts depending on the configuration
 - release a new oelib version for TYPO3 11LTS and PHP 8.0/8.1
+- fix the Core usage to work with TYPO3 9LTS
+- fix more PHPStan warnings
 
 ## :heart: Campaign backers
 
