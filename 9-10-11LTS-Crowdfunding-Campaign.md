@@ -24,7 +24,7 @@ All prices listed in the milestones are net prices.
 
 ### :new_moon: Milestone 1: Compatibility with TYPO3 9LTS
 
-Total required financing: 4000€
+Total required financing: 4400€
 
 Financed: 0€ (0%)
 
@@ -37,6 +37,7 @@ Financed: 0€ (0%)
 - fix the Core usage to work with TYPO3 9LTS
 - fix PHPStan warnings
 - add compatibility with PHP 7.3 and 7.4
+- add type annotations for PHP 7.0
 
 ### :new_moon: Milestone 2: Compatibility with TYPO3 10LTS
 
@@ -55,10 +56,11 @@ Financed: 0€ (0%)
 - fix the Core usage to work with TYPO3 10LTS
 - drop the jQuery dependency for the FE JavaScript
 - add Console commands for the Scheduler tasks
+- add type annotations for PHP 7.2
 
 ### :new_moon: Milestone 3: Compatibility with TYPO3 11LTS
 
-Total required financing: 5000€
+Total required financing: 5500€
 
 Financed: 0€ (0%)
 
@@ -71,6 +73,7 @@ Financed: 0€ (0%)
 - fix more PHPStan warnings
 - switch the tests from the Nimut testing framework to the Core testing framework
 - drop the Scheduler tasks
+- add type annotations for PHP 7.4
 
 ### :new_moon: Milestone 4: Rework the data structures to better match the OpenImmo standard
 
