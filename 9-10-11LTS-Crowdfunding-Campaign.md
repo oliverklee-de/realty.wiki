@@ -54,6 +54,7 @@ Financed: 0€ (0%)
 - fix more PHPStan warnings
 - fix the Core usage to work with TYPO3 10LTS
 - drop the jQuery dependency for the FE JavaScript
+- add Console commands for the Scheduler tasks
 
 ### :new_moon: Milestone 3: Compatibility with TYPO3 11LTS
 
@@ -69,6 +70,7 @@ Financed: 0€ (0%)
 - fix the Core usage to work with TYPO3 11LTS
 - fix more PHPStan warnings
 - switch the tests from the Nimut testing framework to the Core testing framework
+- drop the Scheduler tasks
 
 ### :new_moon: Milestone 4: Rewrite the front end and emails with Extbase/fluid
 
@@ -80,6 +82,12 @@ Financed: 0€ (0%)
 - switch the list views to Extbase/Fluid
 - switch the single view parts to Extbase/Fluid
 - switch the contact form to Extbase/Fluid
+
+### :new_moon: Milestone 5: Rewrite the OpenImmo import with Extbase
+
+Total required financing: 4000€
+
+Financed: 0€ (0%)
 
 ## :heart: Campaign backers
 
