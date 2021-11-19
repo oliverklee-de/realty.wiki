@@ -72,7 +72,13 @@ Financed: 0€ (0%)
 - switch the tests from the Nimut testing framework to the Core testing framework
 - drop the Scheduler tasks
 
-### :new_moon: Milestone 4: Rewrite the front end and emails with Extbase/fluid
+### :new_moon: Milestone 4: Rework the data structures to better match the OpenImmo standard
+
+Total required financing: 4000€
+
+Financed: 0€ (0%)
+
+### :new_moon: Milestone 5: Rewrite the front end and emails with Extbase/fluid
 
 Total required financing: 6000€
 
@@ -83,7 +89,7 @@ Financed: 0€ (0%)
 - switch the single view parts to Extbase/Fluid
 - switch the contact form to Extbase/Fluid
 
-### :new_moon: Milestone 5: Rewrite the OpenImmo import with Extbase
+### :new_moon: Milestone 6: Rewrite the OpenImmo import with Extbase
 
 Total required financing: 4000€
 
