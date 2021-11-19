@@ -40,7 +40,7 @@ Financed: 0€ (0%)
 
 ### :new_moon: Milestone 2: Compatibility with TYPO3 10LTS
 
-Total required financing: 6800€
+Total required financing: 7000€
 
 Financed: 0€ (0%)
 
@@ -57,7 +57,7 @@ Financed: 0€ (0%)
 
 ### :new_moon: Milestone 3: Compatibility with TYPO3 11LTS
 
-Total required financing: ????€
+Total required financing: 6000€
 
 Financed: 0€ (0%)
 
@@ -66,8 +66,9 @@ Financed: 0€ (0%)
 - upgrade PHPUnit
 - add a feature in oelib to conditionally render Fluid template parts depending on the configuration
 - release a new oelib version for TYPO3 11LTS and PHP 8.0/8.1
-- fix the Core usage to work with TYPO3 9LTS
+- fix the Core usage to work with TYPO3 11LTS
 - fix more PHPStan warnings
+- switch the tests from the Nimut testing framework to the Core testing framework
 
 ## :heart: Campaign backers
 
