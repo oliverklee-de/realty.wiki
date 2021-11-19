@@ -78,7 +78,11 @@ Financed: 0€ (0%)
 
 ### :new_moon: Milestone 4: Rework the data structures to better match the OpenImmo standard
 
-Total required financing: 4000€
+Total required financing: 6000€
+
+- update the DB, models, FE output
+- update the OpenImmo import to write to the new structure
+- add an upgrade wizard for existing data
 
 Financed: 0€ (0%)
 
