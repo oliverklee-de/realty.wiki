@@ -90,7 +90,7 @@ Financed: 0€ (0%)
 
 ### :new_moon: Milestone 5: Rewrite the front end and emails with Extbase/fluid
 
-Total required financing: 7500€
+Total required financing: 8000€
 
 Financed: 0€ (0%)
 
@@ -99,6 +99,7 @@ Financed: 0€ (0%)
 - switch the single view parts to Extbase/Fluid
 - switch the contact form to Extbase/Fluid
 - get the extension to work with translations and workspaces
+- update the manual accordingly
 
 ### :new_moon: Milestone 6: Rewrite the OpenImmo import with Extbase
 
