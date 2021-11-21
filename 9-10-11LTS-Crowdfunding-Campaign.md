@@ -16,7 +16,7 @@ As a campaign backer, you will get a backlink from the seminars manual, regular 
 
 I will start work on each top-level milestone (and send the invoices for that milestone) once the corresponding milestone is finished. (And as long as a milestone is not completely financed, you will not receive an invoice for your pledge that covers the corresponding milestone.)
 
-You can always increase you pledge, but you cannot reduce or cancel it. After milestone 1 is financed, you can also pledge for a certain milestone. I'd prefer to do the milestones in order, though. Also, pledging for a certain milestone will spread out the pledges, hence reducing the probability of more milestones getting full funding.
+You can always increase you pledge, but you cannot reduce or cancel it.
 
 All prices listed in the milestones are net prices.
 
