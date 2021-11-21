@@ -3,7 +3,7 @@
 This extension will be compatible with TYPO3 9LTS, 10OLTS and 11LTS. However, this requires quite a lot of work. This crowdfunding campaign will collect the funds for this work.
 
 The goals are to
-- have clean 9LTS, 10LTS and 10LTS compatibility
+- have 9LTS, 10LTS and 11LTS compatibility
 - to reduce dependencies on 3rd-party extensions like mkforms and rn_base (which have been a problem in the past)
 - to have the extensions conform the current PSR-12 coding style
 - to move the extension classes to PSR-4 namespaces
